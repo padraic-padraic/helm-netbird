@@ -55,7 +55,7 @@ global:
 dashboard:
   image:
     repository: netbirdio/dashboard
-    tag: v2.98.0
+    tag: v2.100.0
     pullPolicy: IfNotPresent
   annotations: {}
   labels: {}
@@ -94,7 +94,7 @@ dashboard:
 server:
   image:
     repository: netbirdio/netbird-server
-    tag: 0.83.2
+    tag: 0.84.1
     pullPolicy: IfNotPresent
   annotations: {}
   labels: {}
